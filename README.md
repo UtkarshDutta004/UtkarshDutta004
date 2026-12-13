@@ -28,7 +28,10 @@
 
 <!-- NEW: Snake (only works after you set up the workflow from step 5) -->
 # 🐍 Contribution Snake:
-![Snake](https://raw.githubusercontent.com/UtkarshDutta004/UtkarshDutta004/output/github-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UtkarshDutta004/UtkarshDutta004/output/github-snake-dark.svg">
+  <img alt="Snake" src="https://raw.githubusercontent.com/UtkarshDutta004/UtkarshDutta004/output/github-snake.svg">
+</picture>
 
 ---
 <div align="center">
